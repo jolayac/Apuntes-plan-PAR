@@ -27,6 +27,7 @@ Falta de APIS
 ### Posibles estructuras para el proyecto
 - Monolítica: Todo en un paquete
 - MVVM (Model-View-ViewModel)/capas
+
 ![alt text](image-1.png)
 
 - Microservicios: Servicios independientes que se comunican si un servicio cae, los otros continuan en pie 
